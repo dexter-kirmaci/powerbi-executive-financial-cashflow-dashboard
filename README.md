@@ -1,3 +1,4 @@
+
 # Power BI Executive Financial & Cash-Flow Dashboard Model
 
 A star-schema Power BI financial and cash-flow dashboard architecture, PostgreSQL reconciliation suite, and reusable DAX measures library built for an illustrative Metro Vancouver service contractor (**Pacific Ridge Plumbing & Heating Ltd.**). Built by **Kirmaci Advisory**, Burnaby, BC.
